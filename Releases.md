@@ -1,164 +1,55 @@
-Welcome to the splitbuddy-mobile wiki!
-Version 1.0: MVP (Minimum Viable Product)
+SplitBuddy - Expense Manager App
 
-Core Features
+SplitBuddy is a React Native app designed to help users manage and split expenses efficiently. The app is developed incrementally, with features released in multiple versions. Below you will find a detailed overview of each version, installation instructions, contribution guidelines, and more.
 
-	•	Expense Management
-	•	Add Expense: Users can add expenses with details like amount, category, date, and description.
-	•	Edit/Delete Expense: Ability to modify or delete existing expenses.
-	•	Categorization: Use predefined categories for expenses.
-	•	Expense Splitting: Simple expense splitting between users (without group management).
+Version Releases
 
-User Interface
+Explore the features and technical requirements for each release of SplitBuddy:
 
-	•	Basic UI/UX
-	•	Home Screen: Overview of recent expenses.
-	•	Add Expense Screen: Form for adding new expenses.
-	•	Simple Navigation: Basic navigation between home, add expense, and expense list screens.
+[Version 1.0: MVP (Minimum Viable Product)](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-1.0-MVP)
 
-Technical Requirements
+	•	Core expense management features.
+	•	Basic UI/UX for adding, editing, and categorizing expenses.
+	•	Local storage using AsyncStorage.
 
-	•	Data Storage
-	•	Local Storage: Use AsyncStorage for storing expenses locally.
-	•	State Management
-	•	Implement basic state management using React’s Context API or Redux.
+[Version 1.1: Group Expense Management](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-1.1-Group-Expense-Management)
 
-Non-Functional Requirements
+	•	Introduction of group management.
+	•	Ability to create groups, add/remove members, and assign group expenses.
 
-	•	Performance
-	•	Ensure the app loads quickly and handles basic operations smoothly.
+[Version 1.2: Reports & Analytics](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-1.2-Reports-&-Analytics)
 
-Version 1.1: Group Expense Management
+	•	Reports and analytics features including expense summaries and visualizations.
+	•	Exporting data as PDF/CSV.
 
-New Features
+[Version 1.3: Notifications and Reminders](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-1.3-Notifications-and-Reminders)
 
-	•	Group Management
-	•	Create Group: Users can create groups for managing shared expenses.
-	•	Add/Remove Members: Ability to manage group members.
-	•	Group Expenses: Assign expenses to a specific group.
+	•	Push notifications for reminders on payments, settlements, and expense activities.
 
-User Interface
+[Version 2.0: Authentication & User Management](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-2.0-Authentication-&-User-Management)
 
-	•	Group Screen
-	•	Overview of group expenses and members.
-	•	Option to view individual member contributions.
+	•	User authentication via Email, Google, and Facebook.
+	•	Profile management and password reset functionalities.
 
-Technical Requirements
+[Version 2.1: Currency & Localization](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-2.1-Currency-&-Localization)
 
-	•	Backend & Database
-	•	Start with basic Firebase or Node.js backend to manage groups and shared expenses.
-	•	Sync group-related data with the backend (optional).
+	•	Multi-currency support with real-time conversion rates.
+	•	Localization for multiple languages.
 
-Version 1.2: Reports & Analytics
+[Version 2.2: Advanced Group Management & Debt Settlement](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-2.2-Advanced-Group-Management-&-Debt-Settlement)
 
-New Features
+	•	Advanced group management features with debt tracking and settlement.
 
-	•	Reports & Analytics
-	•	Expense Summary: View monthly/weekly summaries of expenses.
-	•	Graphs & Charts: Visual representation of spending patterns.
-	•	Export Data: Option to export expense reports in PDF/CSV format.
+[Version 2.3: User Feedback & Iteration](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-2.3-User-Feedback-&-Iteration)
 
-User Interface
+	•	In-app user feedback mechanism.
+	•	Continuous improvement based on user feedback.
 
-	•	Report Screen
-	•	Visual analytics for users to track spending.
-	•	Export options integrated into the UI.
+[Version 3.0: Full-Feature Release](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Version-3.0-Full-Feature-Release)
 
-Technical Requirements
+	•	Final integration of all features.
+	•	Marketing and referral enhancements to encourage app growth.
 
-	•	Data Storage
-	•	Introduce Firebase/Firestore integration for storing user expenses (optional).
-	•	Third-Party Libraries
-	•	Integrate chart libraries like Victory Native for graph generation.
+[Post-Version 3.0: Continuous Updates](https://github.com/nageshwar521/splitbuddy-mobile/wiki/Releases/Post-Version-3.0-Continuous-Updates)
 
-Version 1.3: Notifications and Reminders
-
-New Features
-
-	•	Notifications
-	•	Push Notifications: Reminders for due settlements or new group expenses.
-	•	Simple notifications for upcoming payments or expense reminders.
-
-User Interface
-
-	•	Settings Screen
-	•	Option to configure notification preferences.
-
-Technical Requirements
-
-	•	Third-Party Libraries
-	•	Implement notification services using Firebase Cloud Messaging (FCM).
-
-Version 2.0: Authentication & User Management
-
-Core Features
-
-	•	User Authentication
-	•	Sign Up/Sign In: Email, Google, Facebook authentication.
-	•	Profile Management: Update profile information, including name and email.
-	•	Password Reset: Option to reset the password via email.
-
-Technical Requirements
-
-	•	Backend & Database
-	•	Fully integrate Firebase Authentication or OAuth for user management.
-	•	Securely store user data linked with authentication.
-
-User Interface
-
-	•	Profile Screen
-	•	Manage account settings, change password, update profile picture.
-
-Version 2.1: Currency & Localization
-
-New Features
-
-	•	Currency & Localization
-	•	Multi-Currency Support: Handle expenses in multiple currencies with real-time conversion rates.
-	•	Localization: Support for multiple languages in the app.
-
-User Interface
-
-	•	Localization Options
-	•	Settings for selecting language and preferred currency.
-
-Technical Requirements
-
-	•	Third-Party APIs
-	•	Integrate currency conversion APIs.
-	•	Implement language translation files for multi-language support.
-
-Version 2.2: Advanced Group Management & Debt Settlement
-
-New Features
-
-	•	Advanced Group Management
-	•	Settle Debts: Track and settle debts between group members.
-	•	Enhanced group features with detailed balance tracking.
-
-User Interface
-
-	•	Group Management Screen
-	•	Detailed view of debts and settlements within groups.
-
-Version 2.3: User Feedback & Iteration
-
-New Features
-
-	•	User Feedback Mechanism
-	•	In-app feedback submission for user suggestions and bug reports.
-	•	Track user feedback for continuous improvement.
-
-Version 3.0: Full-Feature Release
-
-New Features
-
-	•	Complete Feature Set
-	•	All features from previous versions fully integrated and optimized.
-	•	Additional refinements based on user feedback.
-	•	Marketing and referral features to encourage app growth.
-
-Post-Version 3.0: Continuous Updates
-
-	•	Regular Updates
-	•	Bug fixes, performance enhancements, and new feature additions based on user feedback and market demands.
+	•	Ongoing updates for bug fixes, performance enhancements, and new features.
